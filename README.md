@@ -88,7 +88,7 @@ Dự án này được tạo cho mục đích học tập trong cuộc thi DATAT
 
 ## 🔗 Liên Kết
 
-- GitHub Repository: [DATATHON-2026---Vương-Sloài](https://github.com/TLChuong14104/DATATHON-2026---Vương-Sloài)
+- GitHub Repository: [DATATHON-2026---Vongloai](https://github.com/TLChuong14104/DATATHON-2026---Vongloai)
 - Datathon 2026 Official: [DATATHON_2026.md](DATATHON_2026.md)
 
 ---
